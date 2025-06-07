@@ -1,0 +1,5 @@
+input = input("Enter a sentence ")
+print("reversed : ",input[::-1])
+print("converted to uppercase : ", input.upper())
+print("Converted to lowercase : ", input.lower())
+print(input.title())
