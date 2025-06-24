@@ -1,9 +1,8 @@
-#String Methods
-str = "  Python Programming is Fun !  "
-print(str)
-print(str.upper())
-print(str.lower())
-print(str.strip())
-print(str.replace("Fun","Powerfull"))
-print(str.find("Programming"))
-print(str.count("m"))
+#String Operations
+str1 = "Hello"
+str2 = "World"
+print(str1 + " "+ str2)
+str3 = "python "
+print(str3*3)
+a = "on" in str3
+print(a)

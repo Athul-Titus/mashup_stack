@@ -1,7 +1,9 @@
-#String Slicing
-
-str = "Learn python"
+#String Methods
+str = "  Python Programming is Fun !  "
 print(str)
-print(str[:6])
-print(str[-6:])
-print(str[2:9])
+print(str.upper())
+print(str.lower())
+print(str.strip())
+print(str.replace("Fun","Powerfull"))
+print(str.find("Programming"))
+print(str.count("m"))
