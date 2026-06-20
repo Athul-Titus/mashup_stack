@@ -1,8 +1,8 @@
-'''a = 7
+a = 7
 name = "Mashup stack"
 
 print(a)
-print (name) '''
+print (name) 
 
 '''a,b, c = "python", "java ", "c program"
 
